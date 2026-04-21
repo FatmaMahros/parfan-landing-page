@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parfan | Luxury Fragrances</title>
+    <meta name="description" content="Discover the essence of luxury with Parfan's exclusive collection of fine fragrances.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config for Custom Colors mapped to CSS Variables -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#F3E5AB',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA8000',
+                        },
+                        black: {
+                            bg: '#0F0F0F',
+                            surface: '#1A1A1A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black-bg text-white antialiased">
+    
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-playfair text-3xl font-bold tracking-widest gold-gradient-text uppercase">Parfan</a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#featured" class="text-gray-300 hover:text-gold transition-colors duration-300 uppercase text-sm tracking-[0.2em]">Collection</a>
+                    <a href="#experience" class="text-gray-300 hover:text-gold transition-colors duration-300 uppercase text-sm tracking-[0.2em]">Heritage</a>
+                    <a href="#about" class="text-gray-300 hover:text-gold transition-colors duration-300 uppercase text-sm tracking-[0.2em]">Our Story</a>
+                    <a href="#footer" class="btn-outline-gold px-6 py-2 rounded-sm uppercase text-xs font-bold tracking-widest">Boutique</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gold hover:text-white focus:outline-none transition-colors">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black-surface border-t border-gold border-opacity-30 absolute w-full shadow-2xl">
+            <div class="px-4 pt-4 pb-6 space-y-4">
+                <a href="#featured" class="block text-center py-3 text-base text-gray-300 hover:text-gold uppercase tracking-[0.2em] transition-colors">Collection</a>
+                <a href="#experience" class="block text-center py-3 text-base text-gray-300 hover:text-gold uppercase tracking-[0.2em] transition-colors">Heritage</a>
+                <a href="#about" class="block text-center py-3 text-base text-gray-300 hover:text-gold uppercase tracking-[0.2em] transition-colors">Our Story</a>
+                <a href="#footer" class="block text-center py-3 text-base text-gold uppercase tracking-[0.2em] font-bold border border-gold hover:bg-gold hover:text-black-bg transition-colors">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image/Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Gradient Overlay for readability -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black-bg/80 via-black-bg/40 to-black-bg z-10"></div>
+            <!-- High quality luxury perfume background -->
+            <img src="https://images.unsplash.com/photo-1594035910387-fea477262a4d?q=80&w=2070&auto=format&fit=crop" alt="Luxury Perfume" class="w-full h-full object-cover mix-blend-overlay opacity-50 scale-105" />
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-20 text-center px-4 max-w-4xl fade-in mt-16">
+            <p class="text-gold uppercase tracking-[0.4em] mb-6 text-sm font-semibold">Introducing the new collection</p>
+            <h1 class="font-playfair text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight drop-shadow-2xl">
+                Essence of <br/><span class="gold-gradient-text">Elegance</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+                A symphony of rare notes. Crafted for those who appreciate the extraordinary art of haute perfumery.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <a href="#featured" class="btn-gold px-12 py-4 rounded-sm uppercase tracking-[0.2em] text-sm font-bold w-full sm:w-auto text-center">Discover</a>
+                <a href="#experience" class="btn-outline-gold px-12 py-4 rounded-sm uppercase tracking-[0.2em] text-sm font-bold w-full sm:w-auto text-center">Our Legacy</a>
+            </div>
+        </div>
+
+        <!-- Scroll down indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 animate-bounce">
+            <a href="#featured" class="text-gold opacity-70 hover:opacity-100 transition-opacity">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Perfumes Section -->
+    <section id="featured" class="py-32 bg-black-bg text-center relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="fade-in mb-20">
+                <h2 class="font-playfair text-4xl md:text-6xl font-bold mb-6">Signature <span class="text-gold">Scents</span></h2>
+                <div class="w-24 h-[2px] bg-gold mx-auto mb-8"></div>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg font-light">Explore our most coveted fragrances, each telling a unique story of passion, prestige, and timeless allure.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Product 1 -->
+                <div class="product-card rounded-md overflow-hidden fade-in text-left group">
+                    <div class="relative h-[400px] product-image-container overflow-hidden bg-black-surface">
+                        <img src="images/5996673995295624239_121.jpg" alt="Noir Absolu" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-80 group-hover:opacity-100" />
+                        <div class="absolute top-6 right-6 bg-black-bg/80 border border-gold text-gold text-[10px] uppercase tracking-[0.2em] px-3 py-1.5 rounded-sm z-10 backdrop-blur-md">Bestseller</div>
+                    </div>
+                    <div class="p-8 relative z-10 -mt-20">
+                        <p class="text-gold text-xs tracking-[0.2em] uppercase mb-3 drop-shadow-md">Woody Oriental</p>
+                        <h3 class="font-playfair text-3xl font-bold mb-4 drop-shadow-lg">Noir Absolu</h3>
+                        <p class="text-gray-300 text-sm mb-8 pb-8 border-b border-gray-800 font-light leading-relaxed">A profound blend of dark magnificent oud, Madagascar vanilla, and aged rich leather.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-playfair font-bold text-white tracking-wider">$280</span>
+                            <button class="text-gold uppercase text-xs tracking-[0.1em] font-bold hover:text-white transition-colors cursor-pointer flex items-center gap-2 group/btn">
+                                Add to Cart
+                                <svg class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card rounded-md overflow-hidden fade-in text-left group transform md:-translate-y-12">
+                    <div class="relative h-[400px] product-image-container overflow-hidden bg-black-surface">
+                        <img src="images/5996673995295624240_121.jpg" alt="Aurum Lumiere" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-80 group-hover:opacity-100" />
+                        <div class="absolute top-6 right-6 bg-gold text-black-bg text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-1.5 rounded-sm z-10">New Arrival</div>
+                    </div>
+                    <div class="p-8 relative z-10 -mt-20">
+                        <p class="text-gold text-xs tracking-[0.2em] uppercase mb-3 drop-shadow-md">Floral Amber</p>
+                        <h3 class="font-playfair text-3xl font-bold mb-4 drop-shadow-lg">Aurum Lumière</h3>
+                        <p class="text-gray-300 text-sm mb-8 pb-8 border-b border-gray-800 font-light leading-relaxed">Radiant jasmine intertwined with golden liquid amber and a delicate touch of saffron.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-playfair font-bold text-white tracking-wider">$320</span>
+                            <button class="text-gold uppercase text-xs tracking-[0.1em] font-bold hover:text-white transition-colors cursor-pointer flex items-center gap-2 group/btn">
+                                Add to Cart
+                                <svg class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card rounded-md overflow-hidden fade-in text-left group">
+                    <div class="relative h-[400px] product-image-container overflow-hidden bg-black-surface">
+                        <img src="images/5996673995295624241_121.jpg" alt="Velvet Rose" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-80 group-hover:opacity-100" />
+                    </div>
+                    <div class="p-8 relative z-10 -mt-20">
+                        <p class="text-gold text-xs tracking-[0.2em] uppercase mb-3 drop-shadow-md">Chypre Floral</p>
+                        <h3 class="font-playfair text-3xl font-bold mb-4 drop-shadow-lg">Velvet Rose</h3>
+                        <p class="text-gray-300 text-sm mb-8 pb-8 border-b border-gray-800 font-light leading-relaxed">Pure Damask rose absolute resting gracefully on a deep base of patchouli and musk.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-playfair font-bold text-white tracking-wider">$250</span>
+                            <button class="text-gold uppercase text-xs tracking-[0.1em] font-bold hover:text-white transition-colors cursor-pointer flex items-center gap-2 group/btn">
+                                Add to Cart
+                                <svg class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-24 fade-in">
+                <a href="#" class="btn-outline-gold px-12 py-4 rounded-sm uppercase tracking-[0.2em] text-sm font-bold inline-block hover:scale-105 transition-transform duration-300">View Entire Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Craftsmanship Section -->
+    <section id="experience" class="py-32 bg-black-surface relative border-y border-gold/10 overflow-hidden">
+        <!-- Abstract background elements -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-gold/5 rounded-full filter blur-[100px] -translate-y-1/2 translate-x-1/3"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gold/5 rounded-full filter blur-[100px] translate-y-1/2 -translate-x-1/3"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="lg:w-1/2 fade-in relative group">
+                    <!-- Decorative border -->
+                    <div class="absolute -inset-4 border border-gold opacity-30 transform translate-x-6 translate-y-6 transition-transform duration-700 group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                    <img src="images/5996673995295624238_121.jpg" alt="Ingredients" class="w-full h-[600px] object-cover relative z-10 shadow-2xl grayscale hover:grayscale-0 transition-all duration-1000" />
+                </div>
+                <div class="lg:w-1/2 fade-in">
+                    <p class="text-gold uppercase tracking-[0.3em] mb-4 text-sm font-semibold">The Craftsmanship</p>
+                    <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight">Artisanal <br/><span class="gold-gradient-text">Perfection</span></h2>
+                    <p class="text-gray-300 text-lg mb-6 font-light leading-relaxed">
+                        Every bottle of Parfan is a masterpiece of olfactory art. Our master perfumers source only the rarest and most exquisite raw materials from around the globe.
+                    </p>
+                    <p class="text-gray-400 mb-12 font-light leading-relaxed">
+                        The creation process respects time-honored traditions, allowing the essences to macerate and mature for months, unlocking layers of complexity and unmatched longevity on the skin.
+                    </p>
+                    <div class="grid grid-cols-2 gap-10 border-t border-gold/20 pt-10">
+                        <div>
+                            <h4 class="font-playfair text-2xl text-white mb-3 flex items-center gap-3">
+                                <span class="w-8 h-[1px] bg-gold inline-block"></span>
+                                Sustainable
+                            </h4>
+                            <p class="text-gray-400 text-sm font-light leading-relaxed">Ethically sourced natural ingredients honoring exactly what the earth provides.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-playfair text-2xl text-white mb-3 flex items-center gap-3">
+                                <span class="w-8 h-[1px] bg-gold inline-block"></span>
+                                Handcrafted
+                            </h4>
+                            <p class="text-gray-400 text-sm font-light leading-relaxed">Meticulously bottled and sealed by expert artisans in Grasse, France.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-black-bg pt-24 pb-12 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 mb-20 fade-in">
+                <!-- Branding -->
+                <div class="md:col-span-4 lg:col-span-5">
+                    <a href="#" class="font-playfair text-4xl font-bold tracking-widest gold-gradient-text uppercase mb-8 inline-block">Parfan</a>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed mb-8 max-w-sm">
+                        Elevating everyday moments into extraordinary experiences through the power of haute perfumery and timeless elegance.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-500 hover:text-gold transition-colors transform hover:-translate-y-1 duration-300">
+                            <!-- Instagram Icon -->
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gold transition-colors transform hover:-translate-y-1 duration-300">
+                            <!-- Twitter Icon -->
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Links -->
+                <div class="md:col-span-2 lg:col-span-2">
+                    <h4 class="text-white font-playfair text-lg mb-6 tracking-wide">Collections</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Le Privé</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Oud Exclusif</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Floral Essence</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Home Fragrance</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div class="md:col-span-3 lg:col-span-2">
+                    <h4 class="text-white font-playfair text-lg mb-6 tracking-wide">Services</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Bespoke Creator</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Boutique Appointments</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Complimentary Gifting</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm font-light">Shipping & Returns</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div class="md:col-span-3 lg:col-span-3">
+                    <h4 class="text-white font-playfair text-lg mb-6 tracking-wide">The Newsletter</h4>
+                    <p class="text-gray-400 text-sm font-light mb-6 leading-relaxed">Join our inner circle to receive exclusive access to new releases and private events.</p>
+                    <form class="flex border-b border-gray-600 focus-within:border-gold transition-colors pb-2 group">
+                        <input type="email" placeholder="Email address" required class="bg-transparent border-none focus:outline-none focus:ring-0 text-white w-full text-sm font-light placeholder-gray-600">
+                        <button type="submit" class="text-gold uppercase text-xs tracking-[0.2em] font-bold hover:text-white transition-colors ml-2 cursor-pointer flex items-center">
+                            Join
+                            <svg class="w-4 h-4 ml-2 transform group-focus-within:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gold/10 pt-8 flex flex-col md:flex-row justify-between items-center fade-in">
+                <p class="text-gray-500 text-xs font-light tracking-wide mb-4 md:mb-0">&copy; 2026 Parfan Haute Perfumery. All rights reserved.</p>
+                <div class="flex space-x-8">
+                    <a href="#" class="text-gray-500 hover:text-gold text-xs font-light transition-colors uppercase tracking-wider">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-gold text-xs font-light transition-colors uppercase tracking-wider">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link the JavaScript correctly -->
+    <script src="script.js"></script>
+</body>
+</html>
